@@ -1,0 +1,1202 @@
+[
+    {
+        "source_node": "192.168.1.76",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.182",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 3.98,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.15",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.227",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 9.27,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.67",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.62",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 4.55,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.153",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.212",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 0.62,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.124",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.20",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 5.94,
+            "bert_line_metadata": "BERT_TAG[TCP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.119",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.92",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 3.91,
+            "bert_line_metadata": "BERT_TAG[TCP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.211",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.93",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 3.33,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.113",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.243",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 3.03,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.101",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.1",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 1.44,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.118",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.9",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 2.61,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.140",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.34",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 2.1,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.141",
+        "relationship_edge": "ALERT_U2R",
+        "target_node": "10.0.0.75",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 7.26,
+            "bert_line_metadata": "BERT_TAG[UDP_U2R]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_U2R]."
+        }
+    },
+    {
+        "source_node": "192.168.1.224",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.101",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 7.56,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.190",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.225",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 1.52,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.245",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.20",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 3.68,
+            "bert_line_metadata": "BERT_TAG[TCP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.89",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.56",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 4.72,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.133",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.49",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 5.98,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.28",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.91",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 0.17,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.109",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.238",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 2.18,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.101",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.70",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 6.06,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.117",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.142",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 7.17,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.21",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.106",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 0.92,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.249",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.222",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 8.33,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.139",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.80",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 0.99,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.70",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.204",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 4.9,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.72",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.53",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 8.57,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.24",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.118",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 8.91,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.23",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.79",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 1.46,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.101",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.74",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 4.43,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.116",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.134",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 6.96,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.141",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.53",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 5.18,
+            "bert_line_metadata": "BERT_TAG[UDP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.34",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.240",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 6.23,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.149",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.59",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 5.41,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.62",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.77",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 5.26,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.11",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.196",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 1.99,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.139",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.57",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 3.7,
+            "bert_line_metadata": "BERT_TAG[TCP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.116",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.212",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 7.34,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.218",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.167",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 5.87,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.34",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.221",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 2.75,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.244",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.183",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 9.34,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.50",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.16",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 3.19,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.1",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.101",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 0.64,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.227",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.42",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 3.08,
+            "bert_line_metadata": "BERT_TAG[TCP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.213",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.9",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 2.06,
+            "bert_line_metadata": "BERT_TAG[TCP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.147",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.106",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 9.3,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.246",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.114",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 5.21,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.125",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.46",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 4.27,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.42",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.9",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 5.62,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.222",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.249",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 0.76,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.145",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.156",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 4.35,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.113",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.29",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 1.63,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.169",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.86",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 2.9,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.248",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.94",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 6.59,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.123",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.7",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 9.57,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.186",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.79",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 1.81,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.155",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.211",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 2.97,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.125",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.28",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 7.89,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.58",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.33",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 5.11,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.66",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.231",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 0.86,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.51",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.199",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 3.47,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.198",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.149",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 5.73,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.21",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.4",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 9.86,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.112",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.183",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 9.81,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.134",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.143",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 3.08,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.188",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.168",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 0.8,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.10",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.220",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 6.97,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.127",
+        "relationship_edge": "ALERT_U2R",
+        "target_node": "10.0.0.48",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 3.39,
+            "bert_line_metadata": "BERT_TAG[TCP_U2R]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_U2R]."
+        }
+    },
+    {
+        "source_node": "192.168.1.156",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.179",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 9.6,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.22",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.152",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 8.96,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.6",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.198",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 0.51,
+            "bert_line_metadata": "BERT_TAG[UDP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.13",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.201",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 0.52,
+            "bert_line_metadata": "BERT_TAG[TCP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.70",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.152",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 1.45,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.155",
+        "relationship_edge": "ALERT_R2L",
+        "target_node": "10.0.0.102",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 8.83,
+            "bert_line_metadata": "BERT_TAG[ICMP_R2L]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_R2L]."
+        }
+    },
+    {
+        "source_node": "192.168.1.221",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.111",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 0.51,
+            "bert_line_metadata": "BERT_TAG[TCP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.212",
+        "relationship_edge": "ALERT_R2L",
+        "target_node": "10.0.0.105",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 9.35,
+            "bert_line_metadata": "BERT_TAG[ICMP_R2L]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_R2L]."
+        }
+    },
+    {
+        "source_node": "192.168.1.190",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.152",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 0.31,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.184",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.117",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 6.85,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.198",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.95",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 2.76,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.193",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.60",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 9.08,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.218",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.243",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 0.12,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.206",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.218",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 8.9,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.125",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.245",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 5.57,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.188",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.200",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 1.85,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.169",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.191",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 3.15,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.231",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.234",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 1.01,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.104",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.252",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 1.88,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.127",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.55",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 6.06,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.177",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.114",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 2.93,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.100",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.188",
+        "attributes": {
+            "severity": "High",
+            "protocol": "UDP",
+            "duration": 3.13,
+            "bert_line_metadata": "BERT_TAG[UDP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.100",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.112",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 8.02,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.196",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.78",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 1.65,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.213",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.225",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 4.32,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.160",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.222",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 2.21,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.191",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.156",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 2.93,
+            "bert_line_metadata": "BERT_TAG[TCP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.219",
+        "relationship_edge": "ALERT_PROBE",
+        "target_node": "10.0.0.53",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 9.19,
+            "bert_line_metadata": "BERT_TAG[ICMP_PROBE]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_PROBE]."
+        }
+    },
+    {
+        "source_node": "192.168.1.131",
+        "relationship_edge": "ALERT_U2R",
+        "target_node": "10.0.0.201",
+        "attributes": {
+            "severity": "High",
+            "protocol": "TCP",
+            "duration": 5.78,
+            "bert_line_metadata": "BERT_TAG[TCP_U2R]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_U2R]."
+        }
+    },
+    {
+        "source_node": "192.168.1.112",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.231",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "TCP",
+            "duration": 5.48,
+            "bert_line_metadata": "BERT_TAG[TCP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[TCP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.58",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.118",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "ICMP",
+            "duration": 5.73,
+            "bert_line_metadata": "BERT_TAG[ICMP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_NORMAL]."
+        }
+    },
+    {
+        "source_node": "192.168.1.74",
+        "relationship_edge": "ALERT_DOS",
+        "target_node": "10.0.0.237",
+        "attributes": {
+            "severity": "High",
+            "protocol": "ICMP",
+            "duration": 1.04,
+            "bert_line_metadata": "BERT_TAG[ICMP_DOS]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[ICMP_DOS]."
+        }
+    },
+    {
+        "source_node": "192.168.1.127",
+        "relationship_edge": "ROUTE_TRAFFIC",
+        "target_node": "10.0.0.218",
+        "attributes": {
+            "severity": "Low",
+            "protocol": "UDP",
+            "duration": 3.89,
+            "bert_line_metadata": "BERT_TAG[UDP_NORMAL]",
+            "behavioral_summary": "Traffic observed under operational classification tag BERT_TAG[UDP_NORMAL]."
+        }
+    }
+]
